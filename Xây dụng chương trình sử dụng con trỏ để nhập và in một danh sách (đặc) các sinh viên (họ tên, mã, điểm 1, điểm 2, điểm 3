@@ -1,0 +1,26 @@
+#include<stdio.h> 
+typedef struct{
+  char ten[30];
+  int ma;
+  float d1,d2,d3;
+  }sv;
+void nhap (sv a[], int n){
+  for(int i = 0; i < n; i++){
+    scanf("%s %d %f %f %f ", a[i].ten, &a[i].ma, &a[i].d1, &a[i].d2, &a[i].d3);
+    }
+  }
+void in (sv a[], int n){
+  for(int i = 0; i < n; i++){
+     printf("%s %d %f %f %f\n ", a[i].ten, a[i].ma, a[i].d1, a[i].d2, a[i].d3);
+    }
+  }
+int main()
+{
+  sv a[100];
+  int n;
+  scanf("%d", &n);
+  nhap(a,n);
+  in(a,n);
+  return 0;
+  }
+    
